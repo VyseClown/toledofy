@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "immer": "^4.0.0",
-    "react": "^16.9.0",
+    "immer": "^9.0.21",
+    "react": "^18.3.1",
     "react-dnd": "^9.4.0",
     "react-dnd-html5-backend": "^9.4.0",
-    "react-dom": "^16.9.0",
-    "react-icons": "^3.7.0",
-    "react-scripts": "3.1.2",
-    "styled-components": "^4.3.2"
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.7.0",
+    "react-scripts": "^5.0.1",
+    "styled-components": "^6.7.0"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -32,5 +32,19 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "@tootallnate/once": "^3.0.1",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2",
+    "nth-check": "^3.0.1",
+    "postcss": "^8.5.35",
+    "serialize-javascript": "^7.1.7",
+    "svgo": "^4.1.0",
+    "underscore": "^1.13.9",
+    "uuid": "^14.0.3",
+    "webpack-dev-middleware": "^8.10.0",
+    "webpack-dev-server": "^6.4.1",
+    "websocket-driver": "^0.8.3"
   }
 }
